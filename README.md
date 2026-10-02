@@ -1,10 +1,9 @@
 ## Contact Me:
 
-📧 Visuae - [Ethan.Allen@visuae.uk](mailto:Ethan.Allen@visuae.uk)
-<br>
-📧 Personal - [general@ethana.me](mailto:general@ethana.me)
+**Visuae** - [Ethan.Allen@visuae.uk](mailto:Ethan.Allen@visuae.uk)
+**Personal** - [general@ethana.me](mailto:general@ethana.me)
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### DevOps & Languages
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
@@ -23,3 +22,9 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+## Featured Projects
+
+### AWS Lambda Phone IVR
+Internal IVR for phone system, serverless architecture allows scalability without any compromises. We have tested this on a trial period and have been able to roll out to all internal org users.
+- **Made with:** AWS Lambda, FreePBX, Twilio
