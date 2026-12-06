@@ -1,8 +1,3 @@
-## Contact Me:
-
-**Visuae** - [Ethan.Allen@visuae.uk](mailto:Ethan.Allen@visuae.uk)
-**Personal** - [general@ethana.me](mailto:general@ethana.me)
-
 ## Tech Stack
 
 ### DevOps & Languages
